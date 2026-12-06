@@ -1,0 +1,5 @@
+name: Tumbas
+version: 1.0.0
+main: com.ejemplo.tumbas.TumbasPlugin
+api-version: '1.21'
+description: Tumbas al morir con loot, revivir y brújula de coordenadas.
